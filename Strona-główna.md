@@ -1,5 +1,5 @@
 # Spis treści
-- [Pisanie głosowe](https://github.com/vDeresh/Grace/wiki/_new#pisanie-głosowe)
+- [Pisanie głosowe](https://github.com/vDeresh/Grace/wiki/Strona-główna#pisanie-głosowe)
 
 ## Pisanie głosowe
 ### Po wypowiedzeniu komendy "napisz" bot zapyta co powinien napisać - wtedy należy wypowiedzieć frazę jaką Grace powinna napisać.
