@@ -1,4 +1,3 @@
-# Spis treści
 - [Pisanie głosowe](https://github.com/vDeresh/Grace/wiki/Strona-główna#pisanie-głosowe)
 
 ## Pisanie głosowe
